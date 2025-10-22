@@ -1,0 +1,14 @@
+C:\Users\miku\docs\proj\IP-scanner\bin\Debug\net8.0\AdvancedFileHashComparator.exe
+C:\Users\miku\docs\proj\IP-scanner\bin\Debug\net8.0\AdvancedFileHashComparator.deps.json
+C:\Users\miku\docs\proj\IP-scanner\bin\Debug\net8.0\AdvancedFileHashComparator.runtimeconfig.json
+C:\Users\miku\docs\proj\IP-scanner\bin\Debug\net8.0\AdvancedFileHashComparator.dll
+C:\Users\miku\docs\proj\IP-scanner\bin\Debug\net8.0\AdvancedFileHashComparator.pdb
+C:\Users\miku\docs\proj\IP-scanner\obj\Debug\net8.0\AdvancedFileHashComparator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\miku\docs\proj\IP-scanner\obj\Debug\net8.0\AdvancedFileHashComparator.AssemblyInfoInputs.cache
+C:\Users\miku\docs\proj\IP-scanner\obj\Debug\net8.0\AdvancedFileHashComparator.AssemblyInfo.cs
+C:\Users\miku\docs\proj\IP-scanner\obj\Debug\net8.0\AdvancedFileHashComparator.csproj.CoreCompileInputs.cache
+C:\Users\miku\docs\proj\IP-scanner\obj\Debug\net8.0\AdvancedFileHashComparator.dll
+C:\Users\miku\docs\proj\IP-scanner\obj\Debug\net8.0\refint\AdvancedFileHashComparator.dll
+C:\Users\miku\docs\proj\IP-scanner\obj\Debug\net8.0\AdvancedFileHashComparator.pdb
+C:\Users\miku\docs\proj\IP-scanner\obj\Debug\net8.0\AdvancedFileHashComparator.genruntimeconfig.cache
+C:\Users\miku\docs\proj\IP-scanner\obj\Debug\net8.0\ref\AdvancedFileHashComparator.dll

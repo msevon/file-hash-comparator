@@ -1,0 +1,160 @@
+{
+  "ScanDate": "2025-10-22T21:29:21.7111863Z",
+  "TotalFilesScanned": 457,
+  "DuplicateGroupsCount": 19,
+  "DuplicateGroups": [
+    {
+      "Hash": "04C64E58BC25C149482ED45DBD79E40EFFB89EB7",
+      "FileCount": 2,
+      "Files": [
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\.git\\hooks\\pre-merge-commit.sample",
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\python_version\\.git\\hooks\\pre-merge-commit.sample"
+      ]
+    },
+    {
+      "Hash": "0EC0EC9AC11111433D17EA79E0AE8CEC650DCFA4",
+      "FileCount": 2,
+      "Files": [
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\.git\\hooks\\fsmonitor-watchman.sample",
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\python_version\\.git\\hooks\\fsmonitor-watchman.sample"
+      ]
+    },
+    {
+      "Hash": "2584806BA147152AE005CB675AA4F01D5D068456",
+      "FileCount": 2,
+      "Files": [
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\.git\\hooks\\prepare-commit-msg.sample",
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\python_version\\.git\\hooks\\prepare-commit-msg.sample"
+      ]
+    },
+    {
+      "Hash": "288EFDC0027DB4CFD8B7C47C4AEDDBA09B6DED12",
+      "FileCount": 2,
+      "Files": [
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\.git\\hooks\\pre-rebase.sample",
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\python_version\\.git\\hooks\\pre-rebase.sample"
+      ]
+    },
+    {
+      "Hash": "4DE88EB95A5E93FD27E78B5FB3B5231A8D8917DD",
+      "FileCount": 2,
+      "Files": [
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\.git\\hooks\\applypatch-msg.sample",
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\python_version\\.git\\hooks\\applypatch-msg.sample"
+      ]
+    },
+    {
+      "Hash": "508240328C8B55F8157C93C43BF5E291E5D2FBCB",
+      "FileCount": 2,
+      "Files": [
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\.git\\hooks\\push-to-checkout.sample",
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\python_version\\.git\\hooks\\push-to-checkout.sample"
+      ]
+    },
+    {
+      "Hash": "705A17D259E7896F0082FE2E9F2C0C3B127BE5AC",
+      "FileCount": 2,
+      "Files": [
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\.git\\hooks\\pre-receive.sample",
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\python_version\\.git\\hooks\\pre-receive.sample"
+      ]
+    },
+    {
+      "Hash": "730E6BD5225478BAB6147B7A62A6E2AE21D40507",
+      "FileCount": 2,
+      "Files": [
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\.git\\hooks\\update.sample",
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\python_version\\.git\\hooks\\update.sample"
+      ]
+    },
+    {
+      "Hash": "74CF1D5415A5C03C110240F749491297D65C4C98",
+      "FileCount": 2,
+      "Files": [
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\.git\\hooks\\sendemail-validate.sample",
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\python_version\\.git\\hooks\\sendemail-validate.sample"
+      ]
+    },
+    {
+      "Hash": "8093D68E142DB52DCAB2215E770BA0BBE4CFBF24",
+      "FileCount": 2,
+      "Files": [
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\.git\\hooks\\pre-commit.sample",
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\python_version\\.git\\hooks\\pre-commit.sample"
+      ]
+    },
+    {
+      "Hash": "9635F1B7E12C045212819DD934D809EF07EFA2F4",
+      "FileCount": 2,
+      "Files": [
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\.git\\description",
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\python_version\\.git\\description"
+      ]
+    },
+    {
+      "Hash": "9F1DF7EEA4156BE8A871C292B549B3325E425AA2",
+      "FileCount": 2,
+      "Files": [
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\.git\\HEAD",
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\python_version\\.git\\HEAD"
+      ]
+    },
+    {
+      "Hash": "A599B773B930CA83DBC3A5C7C13059AC4A6EAEDC",
+      "FileCount": 2,
+      "Files": [
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\.git\\hooks\\pre-push.sample",
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\python_version\\.git\\hooks\\pre-push.sample"
+      ]
+    },
+    {
+      "Hash": "B614C2F63DA7DCA9F1DB2E7ADE61EF30448FC96C",
+      "FileCount": 2,
+      "Files": [
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\.git\\hooks\\post-update.sample",
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\python_version\\.git\\hooks\\post-update.sample"
+      ]
+    },
+    {
+      "Hash": "B6D1C8C79B010423313B5009B49B84A6E9CE679E",
+      "FileCount": 2,
+      "Files": [
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\python_version\\.git\\refs\\heads\\main",
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\python_version\\.git\\refs\\remotes\\origin\\main"
+      ]
+    },
+    {
+      "Hash": "C879DF015D97615050AFA7B9641E3352A1E701AC",
+      "FileCount": 2,
+      "Files": [
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\.git\\info\\exclude",
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\python_version\\.git\\info\\exclude"
+      ]
+    },
+    {
+      "Hash": "DE16B096127E787A879695A807FA79137085421E",
+      "FileCount": 3,
+      "Files": [
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\.git\\logs\\HEAD",
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\.git\\logs\\refs\\heads\\main",
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\.git\\logs\\refs\\remotes\\origin\\HEAD"
+      ]
+    },
+    {
+      "Hash": "EE1ED5AAD98A435F2020B6DE35C173B75D9AFFAC",
+      "FileCount": 2,
+      "Files": [
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\.git\\hooks\\commit-msg.sample",
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\python_version\\.git\\hooks\\commit-msg.sample"
+      ]
+    },
+    {
+      "Hash": "F208287C1A92525DE9F5462E905A9D31DE1E2D75",
+      "FileCount": 2,
+      "Files": [
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\.git\\hooks\\pre-applypatch.sample",
+        "C:\\Users\\miku\\docs\\proj\\algotrade\\python_version\\.git\\hooks\\pre-applypatch.sample"
+      ]
+    }
+  ]
+}
